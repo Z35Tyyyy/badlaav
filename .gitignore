@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.venv/
+
+# Node
+node_modules/
+
+# Uploaded and generated media
+uploads/
+outputs/
+
+.DS_Store
